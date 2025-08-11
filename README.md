@@ -1,46 +1,35 @@
-# Personal Portfolio Website
+## 🎯 Objective
+Host a simple static website on GitHub Pages 
 
-A responsive personal portfolio website built with HTML, CSS, and JavaScript. This project was created as part of Task 5 for the Web Development Internship.
-
-## 🚀 Features
-
-- Responsive navigation bar with smooth scrolling
-- Hero section with social media links
-- About Me section
-- Skills showcase with animated cards
-- Projects portfolio section
-- Contact form
-- Mobile-responsive design
-- Modern and clean user interface
-
-## 🛠️ Technologies Used
-
+## �️ Technologies Used
 - HTML5
 - CSS3
 - JavaScript
-- Font Awesome Icons
-- Google Fonts
+- Git & GitHub
+- GitHub Pages
 
-## 📱 Responsive Design
+## 📂 Project Structure
+- `index.html` - Main HTML file containing the website structure
+- `styles.css` - CSS file for styling and layout
+- `script.js` - JavaScript file for interactive functionality
 
-The website is fully responsive and works seamlessly across:
-- Desktop devices
-- Tablets
-- Mobile phones
+## 🚀 Deployment Process
+1. Created GitHub repository named `Internship-Task5`
+2. Cloned repository locally
+3. Added static website files (HTML, CSS, JS)
+4. Committed and pushed files to GitHub
+5. Enabled GitHub Pages in repository settings
+   - Branch: main
+   - Root folder: /
+6. Website is live at: https://draxxycodes.github.io/Internship-Task5/
 
-## 🎨 Sections
-
-1. **Home**: A welcoming hero section with social media links
-2. **About**: Information about the developer
-3. **Skills**: Technical skills displayed with interactive cards
-4. **Projects**: Showcase of development projects
-5. **Contact**: A form for visitors to get in touch
-
-
-
-
-
-
+## � Key Concepts Learned
+- Git version control system
+- GitHub repository management
+- Static website hosting
+- Deployment workflow
+- Continuous deployment basics
 
 
 
+---
